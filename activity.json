@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T20:59:10+00:00",
+  "generated": "2026-11-28T21:09:10+00:00",
   "bots": {
-    "jarvis": false,
-    "ultron": false
+    "jarvis": true,
+    "ultron": true
   },
   "atlas": {
     "fleet": true,
@@ -11,6 +11,10 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-11-28T22:07:04+01:00",
+      "text": "Content-Loop: Freebie-Text für Advance-Directive-Nische (EN)"
+    },
     {
       "at": "2026-11-28T21:59:35+01:00",
       "text": "Auto-Backup 2026-11-28 21:59 — Workspace-Snapshot"
@@ -30,10 +34,6 @@
     {
       "at": "2026-11-28T21:19:35+01:00",
       "text": "Auto-Backup 2026-11-28 21:19 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-11-28T21:09:35+01:00",
-      "text": "Auto-Backup 2026-11-28 21:09 — Workspace-Snapshot"
     }
   ]
 }
