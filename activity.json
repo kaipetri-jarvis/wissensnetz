@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T22:59:26+00:00",
+  "generated": "2026-11-30T23:09:27+00:00",
   "bots": {
-    "jarvis": true,
-    "ultron": true
+    "jarvis": false,
+    "ultron": false
   },
   "atlas": {
     "fleet": true,
@@ -11,6 +11,10 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-12-01T00:06:34+01:00",
+      "text": "Auto-Backup 2026-12-01 00:06 — Workspace-Snapshot"
+    },
     {
       "at": "2026-11-30T23:56:33+01:00",
       "text": "Auto-Backup 2026-11-30 23:56 — Workspace-Snapshot"
@@ -30,10 +34,6 @@
     {
       "at": "2026-11-30T23:26:33+01:00",
       "text": "Auto-Backup 2026-11-30 23:26 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-11-30T23:16:41+01:00",
-      "text": "Desk-Lane Brief-Akquise: Handelsregister-Empfänger, Art.-14-/Widerspruchsblock, HWK-Antrag"
     }
   ]
 }
