@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T21:39:25+00:00",
+  "generated": "2026-11-30T21:49:26+00:00",
   "bots": {
     "jarvis": true,
     "ultron": true
@@ -12,28 +12,28 @@
   },
   "commits": [
     {
+      "at": "2026-11-30T22:49:22+01:00",
+      "text": "Desk-Lane: Adressquelle Website für GmbH/KG (Kai)"
+    },
+    {
+      "at": "2026-11-30T22:46:34+01:00",
+      "text": "Auto-Backup 2026-11-30 22:46 — Workspace-Snapshot"
+    },
+    {
+      "at": "2026-11-30T22:45:54+01:00",
+      "text": "Desk-Lane: Kai entscheidet Brief-Akquise"
+    },
+    {
+      "at": "2026-11-30T22:42:16+01:00",
+      "text": "Tagesnotiz: A2A-Tagesstand an Hades weitergeleitet, Gegenlesen Zielliste und Spickzettel"
+    },
+    {
       "at": "2026-11-30T22:37:21+01:00",
       "text": "Tagesnotiz: Etsy-Loops reduziert"
     },
     {
       "at": "2026-11-30T22:36:35+01:00",
       "text": "Auto-Backup 2026-11-30 22:36 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-11-30T22:26:29+01:00",
-      "text": "Auto-Backup 2026-11-30 22:26 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-11-30T22:21:33+01:00",
-      "text": "Design-Skills: zwölf neue Skills für Desk-Lane eingebaut"
-    },
-    {
-      "at": "2026-11-30T22:16:30+01:00",
-      "text": "Auto-Backup 2026-11-30 22:16 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-11-30T22:10:48+01:00",
-      "text": "Desk-Lane: Spickzettel für drei Vorschauen"
     }
   ]
 }
