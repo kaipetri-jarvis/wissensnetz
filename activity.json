@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T21:32:54+00:00",
+  "generated": "2026-12-08T21:42:54+00:00",
   "bots": {
     "jarvis": true,
     "ultron": true
@@ -11,6 +11,10 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-12-08T22:33:23+01:00",
+      "text": "Auto-Backup 2026-12-08 22:33 — Workspace-Snapshot"
+    },
     {
       "at": "2026-12-08T22:31:01+01:00",
       "text": "Content-Loop: EN-Freebie-Text für Baby Planner (fehlende Sprachlücke)"
@@ -30,10 +34,6 @@
     {
       "at": "2026-12-08T21:53:23+01:00",
       "text": "Auto-Backup 2026-12-08 21:53 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-08T21:43:23+01:00",
-      "text": "Auto-Backup 2026-12-08 21:43 — Workspace-Snapshot"
     }
   ]
 }
