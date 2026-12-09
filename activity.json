@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:02:58+00:00",
+  "generated": "2026-12-09T10:12:58+00:00",
   "bots": {
     "jarvis": true,
     "ultron": true
@@ -11,6 +11,14 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-12-09T11:05:59+01:00",
+      "text": "Etsy: Ticket #28341176 war beantwortet und verfiel; neue Anfrage #29470803 mit Verifizierungsantworten, API-Token und Gmail neu freigegeben, Messung 09.12., Hea"
+    },
+    {
+      "at": "2026-12-09T11:03:26+01:00",
+      "text": "Auto-Backup 2026-12-09 11:03 — Workspace-Snapshot"
+    },
     {
       "at": "2026-12-09T10:53:27+01:00",
       "text": "Auto-Backup 2026-12-09 10:53 — Workspace-Snapshot"
@@ -26,14 +34,6 @@
     {
       "at": "2026-12-09T10:23:26+01:00",
       "text": "Auto-Backup 2026-12-09 10:23 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-09T10:21:14+01:00",
-      "text": "Etsy: Live-Befund 09.12. (0 Verkäufe, Suchindex 0/147) + Nachfass-Entwurf Ticket #28341176"
-    },
-    {
-      "at": "2026-12-09T10:13:26+01:00",
-      "text": "Auto-Backup 2026-12-09 10:13 — Workspace-Snapshot"
     }
   ]
 }
