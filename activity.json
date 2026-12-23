@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:56:23+00:00",
+  "generated": "2026-12-23T21:06:23+00:00",
   "bots": {
     "jarvis": true,
     "ultron": true
@@ -11,6 +11,14 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-12-23T22:06:16+01:00",
+      "text": "Auto-Backup 2026-12-23 22:06 — Workspace-Snapshot"
+    },
+    {
+      "at": "2026-12-23T22:00:44+01:00",
+      "text": "Content-Loop: SEO-Listing für ADHS-Planer Teenager Tagesseite"
+    },
     {
       "at": "2026-12-23T21:56:16+01:00",
       "text": "Auto-Backup 2026-12-23 21:56 — Workspace-Snapshot"
@@ -26,14 +34,6 @@
     {
       "at": "2026-12-23T21:26:16+01:00",
       "text": "Auto-Backup 2026-12-23 21:26 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-23T21:16:16+01:00",
-      "text": "Auto-Backup 2026-12-23 21:16 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-23T21:06:16+01:00",
-      "text": "Auto-Backup 2026-12-23 21:06 — Workspace-Snapshot"
     }
   ]
 }
