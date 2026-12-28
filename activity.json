@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T04:26:52+00:00",
+  "generated": "2026-12-28T04:36:52+00:00",
   "bots": {
     "jarvis": true,
     "ultron": true
@@ -11,6 +11,14 @@
     "online": false
   },
   "commits": [
+    {
+      "at": "2026-12-28T05:36:44+01:00",
+      "text": "Auto-Backup 2026-12-28 05:36 — Workspace-Snapshot"
+    },
+    {
+      "at": "2026-12-28T05:30:07+01:00",
+      "text": "Etsy-Verbesserung 28.12.2026: Begriffe aufgefrischt, Tags geprueft"
+    },
     {
       "at": "2026-12-28T05:26:44+01:00",
       "text": "Auto-Backup 2026-12-28 05:26 — Workspace-Snapshot"
@@ -26,14 +34,6 @@
     {
       "at": "2026-12-28T04:56:44+01:00",
       "text": "Auto-Backup 2026-12-28 04:56 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-28T04:46:44+01:00",
-      "text": "Auto-Backup 2026-12-28 04:46 — Workspace-Snapshot"
-    },
-    {
-      "at": "2026-12-28T04:36:44+01:00",
-      "text": "Auto-Backup 2026-12-28 04:36 — Workspace-Snapshot"
     }
   ]
 }
